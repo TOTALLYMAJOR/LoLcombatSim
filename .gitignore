@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# local editor and environment
+.vscode/
+.env
+.env.*
+
+# local artifacts
+*.Zone.Identifier
+*_Zone.Identifier
+.codex/
+.agents/
